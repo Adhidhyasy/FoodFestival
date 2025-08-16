@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Food Destiny</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.8.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/owl.carousel@2.3.4/dist/assets/owl.carousel.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/select2@4.0.13/dist/css/select2.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tempusdominus-bootstrap-4@5.39.0/build/css/tempusdominus-bootstrap-4.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.min.css">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,700|Josefin+Sans:300,400,700" rel="stylesheet">
+
+    <!-- Modernizr -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/modernizr/2.8.3/modernizr.min.js"></script>
+</head>
+<body data-spy="scroll" data-target="#navbar" class="static-layout">
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg bg-light">
+        <div class="container-fluid">
+            <img src="img/logo2_footer.png" alt="Logo" height="50">
+            <a class="navbar-brand ms-2" href="#">Food Destiny</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link active" href="Home.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="About.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Menu.html">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Team.html">Team</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Book.html">Order</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Special-Dishes
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="special-dishes.html">Beef Steak Sauce</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="special-dishes.html">Salmon Zucchini</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search">
+                    <button class="btn btn-outline-success" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Booking Section -->
+    <section id="gtco-reservation" class="gallery-top section-bg text-center py-5" style="background-image: url(img/reservation-bg.jpg);">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-5">
+                    <div class="section-content bg-white p-5 shadow" style="margin: 50px; padding: 100px;">
+                        <div class="heading-section text-center">
+                            <span class="subheading">Get Food</span>
+                            <h2>Book Now</h2>
+                        </div>
+                        <form method="post" name="contact-us" action="">
+                            <div class="row">
+                                <div class="col-md-12 form-group">
+                                    <input type="text" class="form-control" id="name" name="name" placeholder="Name">
+                                </div>
+                                <div class="col-md-12 form-group">
+                                    <input type="text" class="form-control" id="email" name="email" placeholder="Email">
+                                </div>
+                                <div class="col-md-12 form-group">
+                                    <input type="number" class="form-control" id="phoneNumber" name="phoneNumber" placeholder="Phone">
+                                </div>
+                                <div class="col-md-6 form-group">
+                                    <div class="input-group date" id="datetimepicker4" data-target-input="nearest">
+                                        <input type="text" class="form-control datetimepicker-input" data-target="#datetimepicker4" placeholder="Date" />
+                                        <div class="input-group-append" data-target="#datetimepicker4" data-toggle="datetimepicker">
+                                            <div class="input-group-text">
+                                                <span class="input-icon">📅</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 form-group">
+                                    <div class="input-group date" id="datetimepicker3" data-target-input="nearest">
+                                        <input type="text" class="form-control datetimepicker-input" data-target="#datetimepicker3" placeholder="Time" />
+                                        <div class="input-group-append" data-target="#datetimepicker3" data-toggle="datetimepicker">
+                                            <div class="input-group-text">
+                                                <span class="input-icon">🕒</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-12 form-group">
+                                    <select class="form-control" id="selectPerson">
+                                        <option></option>
+                                        <option>1</option>
+                                        <option>2</option>
+                                        <option>3</option>
+                                        <option>4</option>
+                                        <option>5</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-12 form-group">
+                                    <textarea class="form-control" id="message" name="message" rows="6" placeholder="Your Message ..."></textarea>
+                                </div>
+                                <div class="col-md-12 text-center">
+                                    <button class="btn btn-primary btn-shadow btn-lg" type="submit" name="submit">Send Message</button>
+                                </div>
+                             </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="mastfoot pb-5 bg-white section-padding pb-0" style="padding-top: 60px;">
+        <div class="inner container">
+            <div class="row">
+         	    <div class="col-lg-4">
+         		    <div class="footer-widget pr-lg-5 pr-0">
+                        <div>
+         			        <img src="img/logo2_footer.png" class="img-fluid footer-logo mb-3" alt="logo">
+	         		        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Et obcaecati quisquam id sit omnis explicabo voluptate aut placeat, soluta, nisi ea magni facere, itaque incidunt modi? Magni, et voluptatum dolorem.</p>
+	         		        <nav class="nav nav-mastfoot justify-content-start">
+		                        <a class="nav-link" href="#">
+		                	        <i class="fab fa-facebook-f"></i>
+		                        </a>
+		                        <a class="nav-link" href="#">
+		                	        <i class="fab fa-twitter"></i>
+		                        </a>
+		                        <a class="nav-link" href="#">
+		                	        <i class="fab fa-instagram"></i>
+		                        </a>
+		                    </nav>
+                        </div>
+         		    </div>	
+         	    </div>
+         	    <div class="col-lg-4">
+         		    <div class="footer-widget px-lg-5 px-0">
+                        <div>
+         			        <h4>Useful Links</h4>
+	         		        <ul>
+                                <li class="d-flex justify-content-between"><a href="Login.html">Login</a></li>
+                                <li class="d-flex justify-content-between"><a href="Register.html">Registration</a></li>
+                                <li class="d-flex justify-content-between"><a href="About.html">About</a></li>
+                                <li class="d-flex justify-content-between"><a href="Menu.html">Menu</a></li>
+                                <li class="d-flex justify-content-between"><a href="Book.html">Order</a></li>
+		                    </ul>
+                        </div>
+         		    </div>
+         	    </div>
+         	    <div class="col-lg-4">
+         		    <div class="footer-widget px-lg-5 px-0">
+                        <div></div>
+         			        <h4>Open Hours</h4>
+	         		        <ul class="list-unstyled open-hours">
+		                        <li class="d-flex justify-content-between"><span>Monday</span><span>9:00 - 24:00</span></li>
+		                        <li class="d-flex justify-content-between"><span>Tuesday</span><span>9:00 - 24:00</span></li>
+		                        <li class="d-flex justify-content-between"><span>Wednesday</span><span>9:00 - 24:00</span></li>
+		                        <li class="d-flex justify-content-between"><span>Thursday</span><span>9:00 - 24:00</span></li>
+		                        <li class="d-flex justify-content-between"><span>Friday</span><span>9:00 - 02:00</span></li>
+		                        <li class="d-flex justify-content-between"><span>Saturday</span><span>9:00 - 02:00</span></li>
+		                        <li class="d-flex justify-content-between"><span>Sunday</span><span> Closed</span></li>
+		                    </ul>
+                        </div>
+         		    </div>
+         	    </div>
+         	    <div class="col-md-12 d-flex align-items-center">
+         		    <p class="mx-auto text-center mb-0">Copyright 2019. All Right Reserved. Design by <a href="https://gettemplates.co" target="_blank">Adhidhya</a></p>
+         	    </div>  
+            </div>
+        </div>
+    </footer>
+
+    <!-- External JS -->
+	<script src="vendor/select2/select2.min.js "></script>
+	<script src="vendor/owlcarousel/owl.carousel.min.js"></script>
+	<script src="https://cdn.rawgit.com/noelboss/featherlight/1.7.13/release/featherlight.min.js"></script>
+	<script src="vendor/stellar/jquery.stellar.js" type="text/javascript" charset="utf-8"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/tempusdominus-bootstrap-4/5.0.1/js/tempusdominus-bootstrap-4.min.js"></script>
+
+	<!-- Main JS -->
+	<script src="js/app.min.js "></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
